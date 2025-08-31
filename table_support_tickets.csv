@@ -1,0 +1,21 @@
+ticket_id,priority,category,owner,status,created_ts
+T1000,High,Fraud Reports,Ops-B,In Progress,2025-08-13 00:00:00+00:00
+T1001,Low,Login Issues,Ops-B,In Progress,2025-08-13 03:00:00+00:00
+T1002,Medium,Account Opening,Ops-D,Open,2025-08-13 06:00:00+00:00
+T1003,Medium,Fraud Reports,Ops-D,Resolved,2025-08-13 09:00:00+00:00
+T1004,Low,Fraud Reports,Ops-D,Open,2025-08-13 12:00:00+00:00
+T1005,Medium,Account Opening,Ops-C,In Progress,2025-08-13 15:00:00+00:00
+T1006,Medium,Login Issues,Ops-D,Open,2025-08-13 18:00:00+00:00
+T1007,Medium,Fraud Reports,Ops-A,In Progress,2025-08-13 21:00:00+00:00
+T1008,Medium,Card Lost,Ops-A,In Progress,2025-08-14 00:00:00+00:00
+T1009,Low,KYC Pending,Ops-C,In Progress,2025-08-14 03:00:00+00:00
+T1010,Low,Transaction Failures,Ops-A,Pending,2025-08-14 06:00:00+00:00
+T1011,Medium,Card Lost,Ops-C,In Progress,2025-08-14 09:00:00+00:00
+T1012,Low,Fraud Reports,Ops-A,Resolved,2025-08-14 12:00:00+00:00
+T1013,Critical,Fraud Reports,Ops-C,In Progress,2025-08-14 15:00:00+00:00
+T1014,High,Card Lost,Ops-D,In Progress,2025-08-14 18:00:00+00:00
+T1015,Low,Transaction Failures,Ops-B,In Progress,2025-08-14 21:00:00+00:00
+T1016,Medium,Transaction Failures,Ops-C,Open,2025-08-15 00:00:00+00:00
+T1017,Medium,Fraud Reports,Ops-C,Open,2025-08-15 03:00:00+00:00
+T1018,Low,Account Opening,Ops-A,Open,2025-08-15 06:00:00+00:00
+T1019,Low,KYC Pending,Ops-B,Open,2025-08-15 09:00:00+00:00
