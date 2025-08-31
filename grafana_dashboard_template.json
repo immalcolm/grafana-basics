@@ -1,0 +1,46 @@
+{
+  "title": "Bank Ops Command Center",
+  "panels": [
+    {
+      "type": "timeseries",
+      "title": "Transactions per Minute",
+      "targets": [
+        {
+          "refId": "A",
+          "queryType": "sql",
+          "rawSql": "SELECT timestamp, SUM(txn_count) as value FROM bank_transactions GROUP BY timestamp"
+        }
+      ]
+    },
+    {
+      "type": "barchart",
+      "title": "Failed vs Successful Logins",
+      "targets": [
+        {
+          "refId": "B",
+          "rawSql": "SELECT timestamp, SUM(fail_count) as failed FROM bank_transactions GROUP BY timestamp"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Top 10 Branches by Volume",
+      "targets": [
+        {
+          "refId": "C",
+          "rawSql": "SELECT branch, SUM(txn_count) as total_txn FROM bank_transactions GROUP BY branch ORDER BY total_txn DESC LIMIT 10"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "title": "Fraud Alerts Triggered",
+      "targets": [
+        {
+          "refId": "D",
+          "rawSql": "SELECT SUM(fraud_flags) as alerts FROM bank_transactions"
+        }
+      ]
+    }
+  ]
+}
